@@ -1,6 +1,6 @@
 import { ArrowRight, Clock, Flame, LayoutGrid, Users } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import heroBass from '../assets/hero-bass.svg';
+import heroBanner from '../assets/hero-banner.webp';
 import { ARTIST_GRID, ArtistCard } from '../components/ArtistCard.jsx';
 import { GENRE_GRID, GenreCard } from '../components/GenreCard.jsx';
 import { SearchForm } from '../components/SearchForm.jsx';
@@ -41,8 +41,8 @@ export default function Home() {
   return (
     <>
       <section className="relative overflow-hidden border-b border-line">
-        <img src={heroBass} alt="" className="absolute inset-0 h-full w-full object-cover object-[72%_center]" />
-        <div className="absolute inset-0 bg-gradient-to-r from-canvas via-canvas/85 to-canvas/30 sm:via-canvas/60 sm:to-transparent" />
+        <img src={heroBanner} alt="" fetchpriority="high" className="absolute inset-0 h-full w-full object-cover object-[72%_center]" />
+        <div className="absolute inset-0 bg-gradient-to-r from-canvas via-canvas/85 to-canvas/30 sm:via-canvas/75 sm:to-transparent" />
         <div className="container-page relative py-14 sm:py-20 lg:py-24">
           <h1 className="max-w-xl text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl">
             Sua plataforma de cifras para <span className="text-brand">contrabaixo!</span>

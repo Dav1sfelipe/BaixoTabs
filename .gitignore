@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.pgdata/
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.log
+.DS_Store
+.vscode/
+.idea/

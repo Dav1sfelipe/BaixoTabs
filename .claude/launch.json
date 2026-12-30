@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "baixotabs-api", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev:api"], "port": 3333 },
+    { "name": "baixotabs-web", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev:web"], "port": 5173 }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "baixotabs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma de cifras e tablaturas para contrabaixo",
+  "workspaces": ["backend", "frontend"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup": "npm run db:start && npm run migrate && npm run seed",
+    "dev": "concurrently -k -n api,web -c green,cyan \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "dev:api": "npm run dev -w backend",
+    "dev:web": "npm run dev -w frontend",
+    "db:start": "node backend/scripts/local-db.js start",
+    "db:stop": "node backend/scripts/local-db.js stop",
+    "db:status": "node backend/scripts/local-db.js status",
+    "migrate": "npm run migrate -w backend",
+    "seed": "npm run seed -w backend",
+    "create-admin": "npm run create-admin -w backend --",
+    "test": "npm test -w backend",
+    "build": "npm run build -w frontend",
+    "start": "npm start -w backend"
+  },
+  "devDependencies": { "concurrently": "^9.1.0" }
+}
